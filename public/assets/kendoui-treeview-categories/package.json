@@ -21,6 +21,6 @@
     "chai"          : "1.8.x",
     "coffee-script" : "1.6.x",
     "requirejs"     : "2.1.x",
-    "jquery"        : "2.1.0"
+    "jquery"        : "3.5.0"
   }
 }
